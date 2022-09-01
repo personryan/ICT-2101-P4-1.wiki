@@ -6,7 +6,7 @@ This project aims to develop a web based employee management system for an ambul
 
 # The team and their roles are as follows: 
 
-Shaun Varghese - Team Lead, Back-End Dev 
-Chee Kang Chen - Tech Lead, Full-Stack Dev
-Lim Ryan - QA Engineer, Full-Stack Dev
-Ling Sing Yu - Front-End Dev, UI/UX Designer
+Shaun Varghese - Team Lead, Back-End Dev\
+Chee Kang Chen - Tech Lead, Full-Stack Dev\
+Lim Ryan - QA Engineer, Full-Stack Dev\
+Ling Sing Yu - Front-End Dev, UI/UX Designer\
