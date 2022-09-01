@@ -7,3 +7,4 @@
 5. Does the system need to take into account a staff’s change in availability? Since it updates every wednesday. If any changes made after wednesday does the system need to take into account for this week’s scheduling
 6. Since a driver can double up as a care assistant, how should the system allocate 3 or 4 staff per ambulance? or is that under the purview of the manager?
 7. (Will this app need authentication?)
+8. What are the filters needed on the manager’s job allocation page e.g. drivers, nurses
