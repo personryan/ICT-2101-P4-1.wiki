@@ -2,7 +2,7 @@ Welcome to the ICT2101 P4-1 wiki!
 
 # Ambulance Services Management web app
 
-This project aims to develop a web-based employee management system for an ambulance team in a major hospital. The web app will be built in [PLACEHOLDER] and provide functionality for Managers and Employees.
+This project aims to develop a web-based employee management system for an ambulance team in a major hospital. The web app will be built in React, Express JS and MySQL to provide functionality for Managers and Employees.
 
 ## Identified problems and how they will be addressed:
 
