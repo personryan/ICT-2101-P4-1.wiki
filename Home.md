@@ -1,4 +1,4 @@
-Welcome to the 2101-Project wiki!
+Welcome to the ICT2101 P4-1 wiki!
 
 # Ambulance Services Management web app
 
