@@ -2,9 +2,9 @@ Welcome to the ICT2101 P4-1 wiki!
 
 # Ambulance Services Management web app
 
-This project aims to develop a web based employee management system for an ambulance team in a major hospital. The web app will be built in [PLACEHOLDER] and provide functionality for Managers and Employees.
+This project aims to develop a web-based employee management system for an ambulance team in a major hospital. The web app will be built in [PLACEHOLDER] and provide functionality for Managers and Employees.
 
-# The team and their roles are as follows: 
+# The team and their roles: 
 
 Shaun Varghese - Team Lead, Back-End Dev\
 Chee Kang Chen - Tech Lead, Full-Stack Dev\
